@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  🧪 Scientist who codes &nbsp;•&nbsp; 🐍 Automating ADME / LC-MS workflows &nbsp;•&nbsp; 📍 Rockville, MD
+  Scientist who codes &nbsp;•&nbsp; Automating ADME / LC-MS workflows &nbsp;•&nbsp; Rockville, MD
 </p>
 
 <p align="center">
@@ -22,9 +22,9 @@
 Pharma scientist who automates the tedious parts of the lab — turning manual, error-prone
 workflows (plate maps, LC-MS injection lists, permeability calculations) into one-click reports.
 
-- 🧬 **Focus** — ADME / permeability, QSAR, cheminformatics, ML for chemistry
-- ⚙️ **Build** — Python automation, data pipelines, desktop tools, lab-to-Excel reporting
-- 💡 **Motto** — *If I do it twice by hand, it becomes a script.*
+- **Focus** — ADME / permeability, QSAR, cheminformatics, ML for chemistry
+- **Build** — Python automation, data pipelines, desktop tools, lab-to-Excel reporting
+- **Motto** — *If I do it twice by hand, it becomes a script.*
 
 > Most of my work lives in private research repositories, so my public activity is only part of the picture.
 
