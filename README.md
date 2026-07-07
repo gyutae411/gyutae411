@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=560&lines=Drug+Discovery+Scientist+%2B+Python+Developer;Automating+ADME+%26+LC-MS+workflows;QSAR+%7C+Cheminformatics+%7C+ML+for+Chemistry;Turning+lab+bench+work+into+clean+pipelines" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=580&lines=Drug+Discovery+Scientist+%2B+Python+Developer;Automating+ADME+%26+LC-MS+workflows;QSAR+%7C+Cheminformatics+%7C+ML+for+Chemistry;Turning+lab+bench+work+into+clean+pipelines" alt="Typing SVG" />
   </a>
 </p>
 
@@ -27,10 +27,34 @@ pharma scientist who automates the tedious parts of the lab so the team can focu
 science. I build desktop tools and data pipelines that turn manual, error-prone workflows
 (plate maps, LC-MS injection lists, permeability calculations) into one-click reports.
 
-- 🧬 **Domain:** ADME / permeability screening, QSAR, cheminformatics, ML for chemistry
-- ⚙️ **What I build:** Python automation, data pipelines, desktop apps, lab-to-Excel reporting
-- 🌱 **Currently:** Automating MDCK permeability screening end-to-end (plate design → Papp/Efflux → report)
-- 💡 **Philosophy:** If I do it twice by hand, it becomes a script.
+```python
+class GyutaeLim:
+    role        = "Drug Discovery Scientist + Developer"
+    location    = "Rockville, MD"
+    domain      = ["ADME / permeability", "QSAR", "cheminformatics", "ML for chemistry"]
+    builds      = ["lab automation", "data pipelines", "desktop tools", "lab-to-Excel reporting"]
+    philosophy  = "If I do it twice by hand, it becomes a script."
+```
+
+> 🔒 Most of my work lives in **private / internal research repositories**, so my public
+> contribution graph is only the tip of the iceberg.
+
+---
+
+## 🧫 What I'm Building
+
+**MDCK Automation Tool** — a desktop app that automates the MDCK permeability screening
+workflow end-to-end: builds plate maps and LC-MS injection lists, looks up compound
+formulas and inventory from an internal database, and calculates **Papp, Efflux, and
+% Inhibition** into a single Excel report.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/permeability-Papp%20%C2%B7%20Efflux%20%C2%B7%20%25Inhibition-7AA2F7?style=flat-square" />
+  <img src="https://img.shields.io/badge/pipeline-plate%20design%20%E2%86%92%20LC--MS%20%E2%86%92%20report-9ECE6A?style=flat-square" />
+  <img src="https://img.shields.io/badge/status-internal%2Fprivate-BB9AF7?style=flat-square" />
+</p>
+
+*(Company research repositories are kept private — happy to walk through the work on request.)*
 
 ---
 
@@ -49,34 +73,11 @@ science. I build desktop tools and data pipelines that turn manual, error-prone 
 
 ---
 
-## 📊 GitHub Stats
+## 📈 Activity
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gyutae411&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&include_all_commits=true" alt="GitHub stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gyutae411&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top languages" />
+  <img src="https://streak-stats.demolab.com?user=gyutae411&hide_border=true&theme=tokyonight&hide_total_contributions=false" alt="GitHub streak" />
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=gyutae411&hide_border=true&theme=tokyonight" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=gyutae411&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies" />
-</p>
-
----
-
-## 🚀 Featured Project
-
-### 🧫 MDCK Automation Tool
-A desktop app that automates the **MDCK permeability screening workflow** end-to-end —
-building plate maps and LC-MS injection lists, looking up compound formulas and inventory
-from the internal database, and calculating **Papp, Efflux, and % Inhibition** into a
-single Excel report.
-
-`Python` · `pandas` · `Selenium` · `openpyxl` · `PyInstaller`
-
----
 
 <p align="center">
   <i>💬 Always happy to talk science, automation, or how to make lab data suffer less.</i>
